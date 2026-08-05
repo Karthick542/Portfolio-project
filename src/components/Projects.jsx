@@ -4,8 +4,8 @@ const Projects = () => {
       title: 'Movie Explorer App',
       description: 'An interactive frontend dashboard built to search and explore movie details. Uses the Fetch API to retrieve dynamic movie listings, ratings, and detailed descriptions.',
       tags: ['React.js', 'Fetch API', 'CSS Grid'],
-      github: 'https://github.com',
-      demo: 'https://example.com',
+      github: 'https://github.com/Karthick542/Movie-Explorer_Application',
+      demo: 'https://movie-explorer-application.vercel.app/',
       graphic: (
         <svg className="project-graphic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
@@ -23,8 +23,8 @@ const Projects = () => {
       title: 'Product Listing App',
       description: 'A frontend product catalog system integrating with the Fake Store API. Features category filters, search input queries, ratings indicators, and a clean product grid display.',
       tags: ['React.js', 'Fake Store API', 'CSS Flexbox'],
-      github: 'https://github.com',
-      demo: 'https://example.com',
+      github: 'https://github.com/Karthick542/Aura-Product_listing-project',
+      demo: 'https://aura-product-listing-project.vercel.app/',
       graphic: (
         <svg className="project-graphic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="9" cy="21" r="1"></circle>
