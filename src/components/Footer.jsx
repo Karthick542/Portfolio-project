@@ -31,6 +31,11 @@ const Footer = () => {
               </a>
             </li>
             <li>
+              <a href="#experience" onClick={(e) => handleScrollTo(e, 'experience')} className="footer-link">
+                Experience
+              </a>
+            </li>
+            <li>
               <a href="#projects" onClick={(e) => handleScrollTo(e, 'projects')} className="footer-link">
                 Projects
               </a>
