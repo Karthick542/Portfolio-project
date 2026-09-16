@@ -1022,40 +1022,199 @@ section {
 .contact-info {
   display: flex;
   flex-direction: column;
-  gap: 2.5rem;
+}
+
+.contact-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
 }
 
 .contact-card {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 1.25rem;
+  padding: 1.25rem 1.4rem;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 10px 25px -10px rgba(0, 0, 0, 0.4);
+}
+
+.contact-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 4px;
+  transition: all 0.3s ease;
+}
+
+.contact-card-phone::before {
+  background: linear-gradient(to bottom, #10b981, #06b6d4);
+}
+
+.contact-card-email::before {
+  background: linear-gradient(to bottom, #6366f1, #a855f7);
+}
+
+.contact-card-location::before {
+  background: linear-gradient(to bottom, #ec4899, #f43f5e);
+}
+
+.contact-card:hover {
+  transform: translateX(6px) translateY(-2px);
+  background: rgba(20, 30, 55, 0.85);
+  border-color: rgba(99, 102, 241, 0.35);
+  box-shadow: 0 16px 36px -12px rgba(99, 102, 241, 0.25);
+}
+
+.contact-card-phone:hover {
+  border-color: rgba(16, 185, 129, 0.4);
+  box-shadow: 0 16px 36px -12px rgba(16, 185, 129, 0.25);
+}
+
+.contact-card-location:hover {
+  border-color: rgba(236, 72, 153, 0.4);
+  box-shadow: 0 16px 36px -12px rgba(236, 72, 153, 0.25);
 }
 
 .contact-card-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: var(--border-radius-sm);
-  background: rgba(99, 102, 241, 0.08);
-  border: 1px solid rgba(99, 102, 241, 0.15);
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--primary);
   flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.icon-phone {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  color: #10b981;
+}
+
+.contact-card:hover .icon-phone {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.4);
+  transform: scale(1.06);
+}
+
+.icon-email {
+  background: rgba(99, 102, 241, 0.12);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  color: #818cf8;
+}
+
+.contact-card:hover .icon-email {
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(99, 102, 241, 0.4);
+  transform: scale(1.06);
+}
+
+.icon-location {
+  background: rgba(236, 72, 153, 0.12);
+  border: 1px solid rgba(236, 72, 153, 0.25);
+  color: #f43f5e;
+}
+
+.contact-card:hover .icon-location {
+  background: linear-gradient(135deg, #ec4899, #f43f5e);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(244, 63, 94, 0.4);
+  transform: scale(1.06);
+}
+
+.contact-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-kicker {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-bottom: 0.15rem;
+  text-transform: uppercase;
+}
+
+.contact-card-phone .contact-kicker {
+  color: #34d399;
+}
+
+.contact-card-email .contact-kicker {
+  color: #a5b4fc;
+}
+
+.contact-card-location .contact-kicker {
+  color: #f472b6;
 }
 
 .contact-card-content h4 {
-  font-size: 1.1rem;
-  margin-bottom: 0.25rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+  line-height: 1.2;
 }
 
-.contact-card-content p {
+.contact-val {
   color: var(--text-secondary);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  margin: 0;
+  transition: color 0.2s ease;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.contact-card-content a:hover {
-  color: var(--primary);
+.contact-card:hover .contact-val {
+  color: #f8fafc;
+}
+
+.contact-action-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  transition: all 0.25s ease;
+}
+
+.contact-card:hover .contact-action-badge {
+  background: rgba(99, 102, 241, 0.18);
+  border-color: rgba(99, 102, 241, 0.4);
+  color: #ffffff;
+  transform: translateX(2px);
+}
+
+.contact-card-phone:hover .contact-action-badge {
+  background: rgba(16, 185, 129, 0.18);
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+.contact-card-location:hover .contact-action-badge {
+  background: rgba(236, 72, 153, 0.18);
+  border-color: rgba(236, 72, 153, 0.4);
 }
 
 .contact-form-wrapper {

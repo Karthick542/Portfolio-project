@@ -26,8 +26,8 @@ const Hero = () => {
 
           <div className="hero-buttons">
             <a 
-              href="/Frontend_Resume_Karthick.pdf"         
-              download="Karthick_Resume.pdf" 
+              href="/Karthick resume.pdf"         
+              download="Karthick resume.pdf" 
               className="btn btn-primary"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -38,7 +38,7 @@ const Hero = () => {
               Download Resume
             </a>
             <a 
-              href="/Frontend_Resume_Karthick.pdf" 
+              href="/Karthick resume.pdf" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="btn btn-secondary"
