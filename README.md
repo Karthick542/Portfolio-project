@@ -1,16 +1,42 @@
-# React + Vite
+# 🌐 Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and responsive personal developer portfolio 
+built with React.js.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+🔗 [View Live Project](https://portfolio-project-zeta-mocha-90.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- 👨‍💻 About Me section
+- 🚀 Projects showcase
+- 🛠️ Skills section
+- 📬 Contact section
+- 📱 Fully responsive design
 
-## React Compiler
+## 🛠️ Tech Stack
+- React.js — Functional Components & Hooks
+- JavaScript ES6+
+- CSS3 & Flexbox
+- Media Queries
+- Vercel (Deployment)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⚙️ React Concepts Used
+- useState — State Management
+- Functional Components
+- Reusable UI Components
+- Component-Based Architecture
 
-## Expanding the ESLint configuration
+## 📦 Installation & Setup
+```bash
+git clone https://github.com/Karthick542/Portfolio-project.git
+cd Portfolio-project
+npm install
+npm start
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🤖 Built With AI Assistance
+GitHub Copilot | Claude AI | ChatGPT
+
+## 👨‍💻 Developer
+**Karthick** — [LinkedIn](https://linkedin.com/in/karthickk07)
+| [GitHub](https://github.com/Karthick542)
